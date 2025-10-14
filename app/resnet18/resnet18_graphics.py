@@ -15,7 +15,7 @@ from torchvision import datasets, transforms
 from collections import Counter
 
 # Import da classe correta do modelo (baseado no código fornecido)
-from app.free_model.resnet18 import ModeloLivreHibrido  # Confirme se o path está correto
+from app.resnet18.resnet18 import ModeloLivreHibrido  # Confirme se o path está correto
 
 plt.style.use('seaborn-v0_8-darkgrid')
 sns.set_palette("husl")
